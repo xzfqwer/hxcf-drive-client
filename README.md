@@ -122,13 +122,6 @@ app/src/main/
 | 分享 | `/shares` |
 | 容量统计 | `/admin/stats`（快照，可先 `/admin/maintenance` 触发重算） |
 
-## 已知限制
-
-- `/admin/stats` 是快照数据（默认 6 小时更新），App 会先尝试触发 `maintenance` 再查询；无管理员权限时回退到客户端遍历统计
-- 通过 `/fs/link` 签名直链下载**不会**增加分享的下载次数，只有从分享页 `/s/<id>` 下载才会计数
-- 搜索接口限频 6 次/分钟，输入过快可能返回 429
-- Gopeed 为外部应用，交给它之后 App 无法获取真实进度
-
 ## 许可证
 
 [MIT](LICENSE)
